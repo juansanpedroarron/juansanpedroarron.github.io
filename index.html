@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio de Juan San Pedro</title>
+<meta name="claude:search" content="Portfolio personal de un QA Tester y Desarrollador Java Junior: perfil, aptitudes técnicas, proyectos, experiencia, formación, certificaciones y contacto, con descarga del CV. Diseño en bloques de color verde esmeralda y rosa con una ficha técnica tipo etiqueta, como un sitio de currículum o página personal de desarrollador.">
+<meta name="description" content="Juan San Pedro, QA Tester Junior y Desarrollador Java Junior en Mercedes, Uruguay, en busca de su primera experiencia laboral en IT. Proyectos, aptitudes, formación y CV.">
+<meta property="og:title" content="Juan San Pedro · QA Tester Junior | Desarrollador Java Junior">
+<meta property="og:description" content="Proyectos, aptitudes, formación y CV.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://juansanpedroarron.github.io/">
+<meta property="og:image" content="https://juansanpedroarron.github.io/preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  everyday, sobrio: una página personal que se lee en un minuto
+   IDEA   una etiqueta de control de calidad, como la caja de un producto: rectángulos, filetes negros, datos claros
+   PICTURE la ficha técnica del perfil, dibujada como etiqueta, al lado del nombre
+   COLOUR blanco, bloque esmeralda #00a86b, bloque rosa #ffd6e0, tinta negra; de noche #04140d
+   TYPE   Schibsted Grotesk 800 para títulos, Schibsted Grotesk 400/500 para el texto
+   LAYOUT laptop: nombre en el bloque esmeralda a la izquierda, ficha a la derecha; teléfono: nombre, ficha, botones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#e8f4ec);--muted:light-dark(#3b4a43,#a8c3b4);--em:light-dark(#00a86b,#0b6b47);--on-em:light-dark(#04140d,#f1fbf5);--pink:light-dark(#ffd6e0,#3a1c27);--on-pink:light-dark(#2a0d16,#ffe3ea);--card:light-dark(#ffffff,#08201a);--rule:light-dark(#0b0f0d,#cfe7da)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:20px;letter-spacing:-.01em;line-height:1.2}
+p{margin:0 0 12px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border:2px solid var(--rule);border-radius:4px;font-weight:700;text-decoration:none;background:var(--card);color:var(--ink);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn.dark{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{font-weight:800;font-size:18px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.top nav{display:flex;gap:4px 18px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-weight:500;padding:8px 0}
+.top nav a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){.top nav{overflow-x:auto;flex-wrap:nowrap;width:100%}.top nav a{flex:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio">Juan San Pedro</a>
+    <nav aria-label="Secciones">
+      <a href="#perfil">Perfil</a>
+      <a href="#aptitudes">Aptitudes</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:"name label" "btns label";border-bottom:2px solid var(--rule)}
+.h-name{grid-area:name;background:var(--em);color:var(--on-em);padding:clamp(36px,6vw,88px) max(5vw,16px) 18px}
+.h-btns{grid-area:btns;background:var(--em);color:var(--on-em);padding:8px max(5vw,16px) clamp(36px,6vw,72px);display:flex;flex-wrap:wrap;gap:12px;align-content:start}
+.h-name h1{font-size:clamp(44px,6.4vw,84px);line-height:.98}
+.role{font-size:clamp(20px,2.2vw,26px);font-weight:700;margin:18px 0 10px;line-height:1.25}
+.where{font-size:17px;max-width:34em}
+.h-label{grid-area:label;padding:clamp(24px,4vw,56px) max(5vw,16px);display:flex;align-items:center;background:var(--bg)}
+.label{width:100%;max-width:520px;margin:0 auto;border:3px solid var(--rule);background:var(--card)}
+.label-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;padding:12px 16px;border-bottom:3px solid var(--rule)}
+.label-head b{font-size:22px;font-weight:800;letter-spacing:-.01em}
+.label-head span{font-size:14px;color:var(--muted)}
+.spec{width:100%;border-collapse:collapse;font-size:15.5px}
+.spec th,.spec td{text-align:left;vertical-align:top;padding:9px 16px;border-bottom:1px solid var(--rule)}
+.spec th{width:38%;font-weight:700}
+.label-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;padding:12px 16px;background:var(--pink);color:var(--on-pink);font-weight:700}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#00a86b;margin-right:8px;box-shadow:0 0 0 3px color-mix(in srgb,#00a86b 30%,transparent)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"name" "label" "btns"}.h-btns{padding-top:24px}}
+</style>
+<section class="hero" id="inicio">
+  <div class="h-name">
+    <h1>Juan San Pedro</h1>
+    <p class="role">QA Tester Junior | Desarrollador Java Junior</p>
+    <p class="where">Estudiante de Tecnologías de la Información en UTEC. Busco mi primera experiencia laboral en el rubro IT.</p>
+  </div>
+  <div class="h-label">
+    <div class="label" aria-label="Ficha del perfil">
+      <div class="label-head"><b>Ficha del perfil</b><span>Actualizada: diciembre 2026</span></div>
+      <table class="spec">
+        <tr><th>Puesto buscado</th><td>QA Tester Junior · Desarrollador Java Junior</td></tr>
+        <tr><th>Formación</th><td>Lic. en Tecnologías de la Información, UTEC (en curso)</td></tr>
+        <tr><th>Ubicación</th><td>Mercedes, Soriano, Uruguay</td></tr>
+        <tr><th>Modalidad</th><td>Tiempo completo · presencial, híbrido o remoto</td></tr>
+        <tr><th>Lenguajes</th><td>Java, SQL</td></tr>
+        <tr><th>Testing</th><td>JUnit 5, Mockito, TestLink, Mantis</td></tr>
+        <tr><th>Idiomas</th><td>Español nativo · Inglés básico</td></tr>
+      </table>
+      <div class="label-foot"><span><i class="dot" aria-hidden="true"></i>Disponible para empezar</span><span>5 años en atención al cliente</span></div>
+    </div>
+  </div>
+  <div class="h-btns">
+    <a class="btn dark" href="Juan-San-Pedro-CV.pdf" target="_blank" rel="noopener">Descargar CV (PDF)</a>
+    <a class="btn" href="https://github.com/juansanpedroarron" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/juansanpedro" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.lead{font-size:clamp(18px,1.6vw,20px);max-width:38em}
+.box{border:3px solid var(--rule);background:var(--card)}
+.box h3{padding:12px 16px;border-bottom:3px solid var(--rule)}
+.box ul{margin:0;padding:12px 16px 14px 34px}
+.box li{margin:4px 0}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="perfil">
+  <div class="wrap two">
+    <div>
+      <h2>Sobre mí</h2>
+      <p class="lead" style="margin-top:18px">Estudio la Licenciatura en Tecnologías de la Información en UTEC: tengo 3 semestres aprobados y el título intermedio de Técnico Superior Universitario está previsto para 2027.</p>
+      <p class="lead">Me formé en desarrollo con Java y en testing de software: diseño de casos de prueba, ejecución por ciclos, pruebas unitarias y seguimiento de defectos.</p>
+      <p class="lead">Hace 5 años trabajo en la empresa familiar, en atención al cliente y en la administración y facturación. Ahí aprendí a entender qué necesita cada persona, a trabajar con números con cuidado y a seguir cada reclamo hasta resolverlo.</p>
+    </div>
+    <div class="box">
+      <h3>Qué busco</h3>
+      <ul>
+        <li>Mi primera experiencia laboral en el rubro IT, como QA Tester Junior o Desarrollador Java Junior.</li>
+        <li>Tiempo completo.</li>
+        <li>Presencial, híbrido o remoto, desde Mercedes, Soriano.</li>
+        <li>Un equipo donde seguir aprendiendo, por ejemplo automatización de pruebas.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills-band{background:var(--pink);color:var(--on-pink);border-block:2px solid var(--rule)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px;margin-top:28px}
+.skill{background:var(--card);color:var(--ink);border:3px solid var(--rule);padding:16px}
+.skill h3{margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{border:1.5px solid var(--rule);border-radius:999px;padding:4px 12px;font-size:15px;font-weight:500;white-space:nowrap}
+.skill p{font-size:15px;color:var(--muted);margin:12px 0 0}
+</style>
+<section class="band skills-band" id="aptitudes">
+  <div class="wrap">
+    <h2>Aptitudes</h2>
+    <div class="skills">
+      <div class="skill">
+        <h3>Testing</h3>
+        <ul class="chips"><li>Casos de prueba</li><li>Caja negra</li><li>Regresión</li><li>ReTest</li><li>Pruebas de humo</li><li>JUnit 5</li><li>Mockito</li><li>TestLink</li><li>Mantis</li></ul>
+        <p>Técnicas: particiones de equivalencia, valores límite, tablas de decisión y transición de estados.</p>
+      </div>
+      <div class="skill">
+        <h3>Desarrollo</h3>
+        <ul class="chips"><li>Java</li><li>POO</li><li>Colecciones</li><li>Excepciones</li><li>Maven</li><li>GeneXus</li><li>HTML y CSS</li></ul>
+        <p>Arquitectura en capas y patrones Singleton, Factory Method, Proxy, Facade y DAO.</p>
+      </div>
+      <div class="skill">
+        <h3>Bases de datos</h3>
+        <ul class="chips"><li>SQL</li><li>PostgreSQL</li><li>Modelo entidad-relación</li><li>3FN</li><li>Transacciones</li></ul>
+        <p>Claves, restricciones CHECK y dominios.</p>
+      </div>
+      <div class="skill">
+        <h3>Herramientas</h3>
+        <ul class="chips"><li>Git</li><li>GitHub</li><li>GitLab</li><li>Docker</li><li>IntelliJ IDEA</li><li>DBeaver</li><li>pgAdmin</li><li>Excel</li></ul>
+        <p>Trabajo con ramas (Git Flow) y Merge Requests.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));gap:20px;margin-top:28px}
+.proj{border:3px solid var(--rule);background:var(--card);display:flex;flex-direction:column}
+.proj-head{padding:16px;border-bottom:3px solid var(--rule)}
+.proj-head h3{font-size:22px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:15px;color:var(--muted)}
+.state{font-weight:700;padding:1px 10px;border-radius:999px;white-space:nowrap}
+.done{background:#00a86b;color:#04140d}
+.doing{background:var(--pink);color:var(--on-pink)}
+.proj-body{padding:16px;flex:1}
+.proj-body ul{margin:8px 0 0;padding-left:20px}
+.proj-body li{margin:6px 0}
+.proj-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 16px;border-top:3px solid var(--rule)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.tags li{font-size:14px;font-weight:500;background:color-mix(in srgb,var(--em) 22%,transparent);padding:2px 9px;border-radius:3px;white-space:nowrap}
+</style>
+<section class="band" id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos</h2>
+    <div class="projects">
+      <article class="proj">
+        <div class="proj-head">
+          <h3>SECU: sistema de gestión de becas</h3>
+          <div class="meta"><span class="state done">Terminado</span><span>UTEC · 2026</span><span>Equipo de 5</span></div>
+        </div>
+        <div class="proj-body">
+          <p>Sistema por consola que gestiona becas de punta a punta: usuarios, postulaciones, evaluación con rúbrica, documentos y resultados exportables a Excel. Aprobado en la defensa final.</p>
+          <strong>Mi parte</strong>
+          <ul>
+            <li>Módulos de autenticación y gestión de usuarios: contraseña cifrada, contraseña temporal, alta, modificación, baja lógica y reactivación.</li>
+            <li>Alta de usuarios como transacción sobre tres tablas, con commit y rollback.</li>
+            <li>13 de las 40 pruebas unitarias, con JUnit 5 y Mockito.</li>
+            <li>Ejecución de 92 casos de prueba en TestLink y seguimiento de defectos en Mantis hasta su cierre.</li>
+            <li>Después de la entrega, en mi copia del repositorio recuperé cambios que se habían perdido y corregí la configuración de la conexión a la base de datos.</li>
+          </ul>
+        </div>
+        <div class="proj-foot">
+          <ul class="tags"><li>Java 21</li><li>PostgreSQL 16</li><li>Docker</li><li>JUnit 5</li><li>Mockito</li></ul>
+          <a class="btn" href="https://github.com/juansanpedroarron/SECU" target="_blank" rel="noopener">Ver código</a>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="proj-head">
+          <h3>Pruebas manuales de una tienda online</h3>
+          <div class="meta"><span class="state doing">En curso</span><span>Proyecto personal · 2026</span><span>Sitio: SauceDemo</span></div>
+        </div>
+        <div class="proj-body">
+          <p>Proyecto completo de QA sobre SauceDemo, una tienda de demostración pensada para practicar testing: planificación, diseño, ejecución y reporte.</p>
+          <ul>
+            <li>Plan de pruebas con alcance, ciclos, criterios de salida y severidades.</li>
+            <li>47 casos de prueba diseñados con particiones de equivalencia, valores límite, tabla de decisión y transición de estados.</li>
+            <li>Control de los cálculos del resumen de compra: subtotal, impuesto y total.</li>
+            <li>Tres ciclos de ejecución: funcional, usuarios con comportamiento distinto y regresión en un segundo navegador.</li>
+            <li>Errores reportados como Issues de GitHub, con pasos, severidad y evidencia.</li>
+          </ul>
+        </div>
+        <div class="proj-foot">
+          <ul class="tags"><li>Excel</li><li>GitHub Issues</li><li>Chrome</li><li>Edge</li></ul>
+          <span style="font-size:15px;color:var(--muted)">Repositorio al terminar la ejecución</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.exp-band{border-top:2px solid var(--rule)}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,56px);margin-top:28px;align-items:start}
+.job-when{font-size:15px;color:var(--muted);margin-top:6px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin:6px 0}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band exp-band" id="experiencia">
+  <div class="wrap">
+    <h2>Experiencia</h2>
+    <div class="job">
+      <div>
+        <h3>Atención al cliente y administración</h3>
+        <p class="job-when">Empresa familiar · Mercedes · 2021 – actualidad</p>
+      </div>
+      <ul>
+        <li>Administración y facturación de toda la empresa.</li>
+        <li>Comunicación diaria con clientes: relevamiento de necesidades y respuesta a consultas.</li>
+        <li>Gestión de reclamos e incidentes hasta su resolución.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.edu-band{background:var(--em);color:var(--on-em);border-block:2px solid var(--rule)}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px;margin-top:28px;align-items:start}
+.edu .box{color:var(--ink)}
+.edu .box p{padding:12px 16px 4px;margin:0}
+.edu .box .small{padding-top:0;padding-bottom:14px;color:var(--muted);font-size:15px}
+.certs{width:100%;border-collapse:collapse;font-size:15.5px}
+.certs th,.certs td{text-align:left;padding:9px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+.certs th{font-weight:700;border-bottom:3px solid var(--rule)}
+.certs td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.certs td:last-child{white-space:nowrap}
+@media(max-width:860px){.edu{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.certs{font-size:13.5px}.certs th,.certs td{padding:8px 8px}.certs td:last-child{white-space:normal}}
+</style>
+<section class="band edu-band" id="formacion">
+  <div class="wrap">
+    <h2>Formación</h2>
+    <div class="edu">
+      <div style="display:grid;gap:20px">
+        <div class="box">
+          <h3>Licenciatura en Tecnologías de la Información</h3>
+          <p>UTEC, Universidad Tecnológica del Uruguay · en curso</p>
+          <p class="small">3 semestres aprobados. Título intermedio de Técnico Superior Universitario en Tecnologías de la Información previsto para 2027.</p>
+        </div>
+        <div class="box">
+          <h3>Idiomas</h3>
+          <p>Español: nativo</p>
+          <p class="small">Inglés: básico; lectura de documentación técnica.</p>
+        </div>
+      </div>
+      <div class="box">
+        <h3>Cursos y certificaciones</h3>
+        <div class="scroll">
+          <table class="certs">
+            <thead><tr><th>Año</th><th>Curso</th><th>Emitido por</th></tr></thead>
+            <tbody>
+              <tr><td>2025</td><td>Introducción a la informática en la nube</td><td>IBM</td></tr>
+              <tr><td>2025</td><td>Introduction to Software Engineering</td><td>IBM</td></tr>
+              <tr><td>2025</td><td>Introduction to Cloud Computing</td><td>Coursera</td></tr>
+              <tr><td>2024</td><td>Aspectos básicos de la asistencia técnica</td><td>Google</td></tr>
+              <tr><td>2024</td><td>Fundamentos de la gestión de proyectos</td><td>Google</td></tr>
+              <tr><td>2023</td><td>GeneXus 18 Junior Analyst</td><td>GeneXus</td></tr>
+              <tr><td>2023</td><td>GeneXus 18 Junior Developer</td><td>GeneXus</td></tr>
+              <tr><td>2023</td><td>Pensamiento lógico: algoritmos y diagramas de flujo</td><td>Platzi</td></tr>
+              <tr><td>2023</td><td>Pensamiento lógico: manejo de datos, estructuras y funciones</td><td>Platzi</td></tr>
+              <tr><td>2022</td><td>Web Development – Front End</td><td>Ceibal</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.contact p{font-size:18px;margin-top:12px;max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.mail{font-weight:700;overflow-wrap:anywhere}
+footer{padding:20px max(5vw,16px);border-top:2px solid var(--rule);font-size:14px;color:var(--muted)}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contacto">
+  <div class="wrap contact">
+    <div>
+      <h2>Contacto</h2>
+      <p>Escribime a <a class="mail" href="mailto:juansanpedroarron@gmail.com">juansanpedroarron@gmail.com</a> o por LinkedIn. En el CV están todos mis datos.</p>
+    </div>
+    <div class="links">
+      <a class="btn dark" href="Juan-San-Pedro-CV.pdf" target="_blank" rel="noopener">Descargar CV (PDF)</a>
+      <a class="btn" href="https://www.linkedin.com/in/juansanpedro" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/juansanpedroarron" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Juan San Pedro · Mercedes, Soriano, Uruguay</div></footer>
+
+</body>
+</html>
