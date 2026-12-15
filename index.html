@@ -99,7 +99,7 @@ a{color:inherit}
         <tr><th>Ubicación</th><td>Mercedes, Soriano, Uruguay</td></tr>
         <tr><th>Modalidad</th><td>Tiempo completo · presencial, híbrido o remoto</td></tr>
         <tr><th>Lenguajes</th><td>Java, SQL</td></tr>
-        <tr><th>Testing</th><td>JUnit 5, Mockito, TestLink, Mantis</td></tr>
+        <tr><th>Testing</th><td>Selenium, JUnit 5, Mockito, TestLink, Mantis</td></tr>
         <tr><th>Idiomas</th><td>Español nativo · Inglés básico</td></tr>
       </table>
       <div class="label-foot"><span><i class="dot" aria-hidden="true"></i>Disponible para empezar</span><span>5 años en atención al cliente</span></div>
@@ -126,7 +126,7 @@ a{color:inherit}
     <div>
       <h2>Sobre mí</h2>
       <p class="lead" style="margin-top:18px">Estudio la Licenciatura en Tecnologías de la Información en UTEC: tengo 3 semestres aprobados y el título intermedio de Técnico Superior Universitario está previsto para 2027.</p>
-      <p class="lead">Me formé en desarrollo con Java y en testing de software: diseño de casos de prueba, ejecución por ciclos, pruebas unitarias y seguimiento de defectos.</p>
+      <p class="lead">Me formé en desarrollo con Java y en testing de software: diseño de casos de prueba, ejecución por ciclos, pruebas unitarias, automatización con Selenium y seguimiento de defectos.</p>
       <p class="lead">Hace 5 años trabajo en la empresa familiar, en atención al cliente y en la administración y facturación. Ahí aprendí a entender qué necesita cada persona, a trabajar con números con cuidado y a seguir cada reclamo hasta resolverlo.</p>
     </div>
     <div class="box">
@@ -155,7 +155,7 @@ a{color:inherit}
     <div class="skills">
       <div class="skill">
         <h3>Testing</h3>
-        <ul class="chips"><li>Casos de prueba</li><li>Caja negra</li><li>Regresión</li><li>ReTest</li><li>Pruebas de humo</li><li>JUnit 5</li><li>Mockito</li><li>TestLink</li><li>Mantis</li></ul>
+        <ul class="chips"><li>Casos de prueba</li><li>Caja negra</li><li>Regresión</li><li>ReTest</li><li>Pruebas de humo</li><li>Selenium WebDriver</li><li>Page Object Model</li><li>JUnit 5</li><li>Mockito</li><li>TestLink</li><li>Mantis</li></ul>
         <p>Técnicas: particiones de equivalencia, valores límite, tablas de decisión y transición de estados.</p>
       </div>
       <div class="skill">
@@ -179,6 +179,7 @@ a{color:inherit}
 
 <style>
 .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));gap:20px;margin-top:28px}
+@media(min-width:1100px){.projects{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .proj{border:3px solid var(--rule);background:var(--card);display:flex;flex-direction:column}
 .proj-head{padding:16px;border-bottom:3px solid var(--rule)}
 .proj-head h3{font-size:22px}
@@ -236,6 +237,25 @@ a{color:inherit}
         <div class="proj-foot">
           <ul class="tags"><li>Excel</li><li>GitHub Issues</li><li>Chrome</li><li>Edge</li></ul>
           <a class="btn" href="https://github.com/juansanpedroarron/qa-saucedemo" target="_blank" rel="noopener">Ver proyecto</a>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="proj-head">
+          <h3>Automatización de pruebas con Selenium</h3>
+          <div class="meta"><span class="state done">Terminado</span><span>Proyecto personal · 2026</span><span>Sitio: SauceDemo</span></div>
+        </div>
+        <div class="proj-body">
+          <p>Los 6 casos de regresión de mi proyecto de pruebas manuales, automatizados en Java. Lo que a mano lleva varios minutos ahora se ejecuta en segundos.</p>
+          <ul>
+            <li>Pruebas con Selenium WebDriver y JUnit 5, organizadas con el patrón Page Object Model.</li>
+            <li>Se ejecutan en Chrome y en Edge: las 6 pasaron en los dos navegadores.</li>
+            <li>Esperas explícitas y selectores data-test, para que las pruebas sean estables.</li>
+            <li>Montos de la compra verificados contra el cálculo esperado: subtotal, impuesto y total.</li>
+          </ul>
+        </div>
+        <div class="proj-foot">
+          <ul class="tags"><li>Java 21</li><li>Selenium</li><li>JUnit 5</li><li>Maven</li></ul>
+          <a class="btn" href="https://github.com/juansanpedroarron/saucedemo-selenium-java" target="_blank" rel="noopener">Ver código</a>
         </div>
       </article>
     </div>
